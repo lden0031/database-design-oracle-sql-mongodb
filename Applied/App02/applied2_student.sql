@@ -2,9 +2,9 @@
 Databases Applied 2
 applied2_student.sql
 
-student id:
-student name:
-last modified date:
+student id: lden0031
+student name: Deng Lingsha
+last modified date: 13 March
 
 */
 
