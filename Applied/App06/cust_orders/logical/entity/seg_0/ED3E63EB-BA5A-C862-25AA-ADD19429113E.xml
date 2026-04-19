@@ -1,0 +1,75 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="ED3E63EB-BA5A-C862-25AA-ADD19429113E" name="PRODUCT">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-04-17 07:11:39 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="400D5B64-CF92-8D7C-A81A-9431BBA2BB70" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="prod_no" id="42EC35B9-4EAF-6923-AB26-B6EC686C3B11">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-04-17 07:13:21 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="400D5B64-CF92-8D7C-A81A-9431BBA2BB70" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="prod_desc" id="7E37A0B2-64D3-39ED-3F0A-DDFABAC4EE72">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-04-17 07:14:10 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="400D5B64-CF92-8D7C-A81A-9431BBA2BB70" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="prod_unitprice" id="FD3DC5D1-F95D-0ECF-6469-D11F37EBA9D0">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-04-17 07:14:39 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="400D5B64-CF92-8D7C-A81A-9431BBA2BB70" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="CBD52F4C-73EE-7255-4A07-BC4ADF19CE0F" name="PRODUCT PK">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-04-17 07:13:58 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="400D5B64-CF92-8D7C-A81A-9431BBA2BB70" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>42EC35B9-4EAF-6923-AB26-B6EC686C3B11</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
