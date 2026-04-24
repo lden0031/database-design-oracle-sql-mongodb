@@ -1,0 +1,128 @@
+SQL> drop table salesrep cascade constraints purge;
+
+Table SALESREP dropped.
+
+SQL> drop table salesrep_drug cascade constraints purge;
+
+Table SALESREP_DRUG dropped.
+
+SQL> drop table drug cascade constraints purge;
+
+Table DRUG dropped.
+
+SQL> CREATE TABLE salesrep (
+  2      slsrep_id     NUMBER(3) NOT NULL,
+  3      slsrep_name   VARCHAR2(50) NOT NULL,
+  4      slsrep_mobile     CHAR(10) NOT NULL
+  5  );
+
+Table SALESREP created.
+
+SQL> 
+SQL> COMMENT ON COLUMN salesrep.slsrep_id IS
+  2      'Salesrep id';
+
+Comment created.
+
+SQL> COMMENT ON COLUMN salesrep.slsrep_name IS
+  2      'Salesrep name';
+
+Comment created.
+
+SQL> COMMENT ON COLUMN salesrep.slsrep_mobile IS
+  2      'Salesrep mobile';
+
+Comment created.
+
+SQL> 
+SQL> 
+SQL> alter table salesrep add constraint salesrep_pk primary key (slsrep_id);
+
+Table SALESREP altered.
+
+SQL> alter table salesrep add constraint uq_salesrep_mobile UNIQUE (slsrep_mobile);
+
+Table SALESREP altered.
+
+SQL> 
+SQL> CREATE TABLE drug (
+  2      drug_code     CHAR(6) NOT NULL,
+  3      drug_name   VARCHAR2(50) NOT NULL,
+  4      drug_pbs     CHAR(1) NOT NULL
+  5  );
+
+Table DRUG created.
+
+SQL> 
+SQL> COMMENT ON COLUMN drug.drug_code  IS
+  2      'Drug code';
+
+Comment created.
+
+SQL> COMMENT ON COLUMN drug.drug_name  IS
+  2      'Drug name';
+
+Comment created.
+
+SQL> COMMENT ON COLUMN drug.drug_pbs IS
+  2      'Drug PBS';
+
+Comment created.
+
+SQL> alter table drug add constraint drug_pk primary key (drug_code);
+
+Table DRUG altered.
+
+SQL> alter table drug
+  2      add constraint chk_drug_pbs
+  3          check ( drug_pbs in ( 'Y',
+  4                                'N' ) );
+
+Table DRUG altered.
+
+SQL> 
+SQL> CREATE TABLE salesrep_drug (
+  2      drug_code     CHAR(6) NOT NULL,
+  3      slsrep_id   NUMBER(3) NOT NULL,
+  4      sd_date_assigned     Date NOT NULL
+  5  );
+
+Table SALESREP_DRUG created.
+
+SQL> 
+SQL> COMMENT ON COLUMN salesrep_drug.drug_code IS
+  2      'Drug code';
+
+Comment created.
+
+SQL> COMMENT ON COLUMN salesrep_drug.slsrep_id IS
+  2      'Salesrep id';
+
+Comment created.
+
+SQL> COMMENT ON COLUMN salesrep_drug.sd_date_assigned IS
+  2      'Salesrep drug date assigned';
+
+Comment created.
+
+SQL> 
+SQL> alter table salesrep_drug
+  2      add constraint salesrep_drug_pk
+  3          primary key ( drug_code,
+  4                        slsrep_id );
+
+Table SALESREP_DRUG altered.
+
+SQL> alter table salesrep_drug
+  2      add constraint drug_salesrep_drug_fk foreign key ( drug_code )
+  3          references drug ( drug_code );
+
+Table SALESREP_DRUG altered.
+
+SQL> alter table salesrep_drug
+  2      add constraint salesrep_salesrep_drug_fk foreign key ( slsrep_id )
+  3          references salesrep ( slsrep_id );
+
+Table SALESREP_DRUG altered.
+
+SQL> spool off

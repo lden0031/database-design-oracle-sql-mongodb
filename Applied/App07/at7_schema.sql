@@ -48,5 +48,28 @@ alter table drug
         check ( drug_pbs in ( 'Y',
                               'N' ) );
 
+CREATE TABLE salesrep_drug (
+    drug_code     CHAR(6) NOT NULL,
+    slsrep_id   NUMBER(3) NOT NULL,
+    sd_date_assigned     Date NOT NULL
+);
+
+COMMENT ON COLUMN salesrep_drug.drug_code IS
+    'Drug code';
+COMMENT ON COLUMN salesrep_drug.slsrep_id IS
+    'Salesrep id';
+COMMENT ON COLUMN salesrep_drug.sd_date_assigned IS
+    'Salesrep drug date assigned';
+
+alter table salesrep_drug
+    add constraint salesrep_drug_pk
+        primary key ( drug_code,
+                      slsrep_id );
+alter table salesrep_drug
+    add constraint drug_salesrep_drug_fk foreign key ( drug_code )
+        references drug ( drug_code );
+alter table salesrep_drug
+    add constraint salesrep_salesrep_drug_fk foreign key ( slsrep_id )
+        references salesrep ( slsrep_id );
 spool off
 set echo off
