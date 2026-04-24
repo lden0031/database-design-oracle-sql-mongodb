@@ -1,0 +1,83 @@
+SQL> --Task 1
+SQL> alter table unit add(
+  2      unit_credit_points number (2,0) default 6 not null ,
+  3      constraint chk_unitcreditpoints CHECK (unit_credit_points in (3,6,12))
+  4  );
+
+Table UNIT altered.
+
+SQL> comment on column unit.unit_credit_points is 'Unit credit points';
+
+Comment created.
+
+SQL> --Task 2
+SQL> drop table course cascade constraints purge;
+
+Table COURSE dropped.
+
+SQL> drop table course_unit cascade constraints purge;
+
+Table COURSE_UNIT dropped.
+
+SQL> 
+SQL> create table course 
+  2  (course_code char(5) not null,
+  3  course_name varchar2(20) not null,
+  4  course_totalpoints number(3) not null
+  5  );
+
+Table COURSE created.
+
+SQL> 
+SQL> --comments on colums should be added here
+SQL> alter table course add constraint course_pk primary key (course_code);
+
+Table COURSE altered.
+
+SQL> 
+SQL> create table course_unit (
+  2      course_code char(5) not null,
+  3      unit_code char(7) not null
+  4  );
+
+Table COURSE_UNIT created.
+
+SQL> --comments
+SQL> alter table course_unit add constraint course_unit_pk primary key(
+  2                                                      course_code,
+  3                                                      unit_code
+  4  ) ;
+
+Table COURSE_UNIT altered.
+
+SQL> 
+SQL> alter table course_unit add constraint course_courseunit_pk foreign key(course_code)
+  2  references course(course_code);
+
+Table COURSE_UNIT altered.
+
+SQL> alter table course_unit add constraint unit_courseunit_pk foreign key(unit_code)
+  2  references unit(unit_code);
+
+Table COURSE_UNIT altered.
+
+SQL> -- observe the unit column
+SQL> describe unit;
+Name               Null?    Type         
+------------------ -------- ------------ 
+UNIT_CODE         NOT NULL CHAR(7)     
+UNIT_NAME         NOT NULL VARCHAR2(50) 
+UNIT_CREDIT_POINTS NOT NULL NUMBER(2)   
+SQL> describe course;
+Name               Null?    Type         
+------------------ -------- ------------ 
+COURSE_CODE       NOT NULL CHAR(5)     
+COURSE_NAME       NOT NULL VARCHAR2(20) 
+COURSE_TOTALPOINTS NOT NULL NUMBER(3)   
+SQL> describe course_unit;
+Name        Null?    Type    
+----------- -------- ------- 
+COURSE_CODE NOT NULL CHAR(5) 
+UNIT_CODE  NOT NULL CHAR(7) 
+SQL> 
+SQL> spool off
