@@ -30,7 +30,23 @@ COMMENT ON COLUMN salesrep.slsrep_mobile IS
 alter table salesrep add constraint salesrep_pk primary key (slsrep_id);
 alter table salesrep add constraint uq_salesrep_mobile UNIQUE (slsrep_mobile);
 
+CREATE TABLE drug (
+    drug_code     CHAR(6) NOT NULL,
+    drug_name   VARCHAR2(50) NOT NULL,
+    drug_pbs     CHAR(1) NOT NULL
+);
 
+COMMENT ON COLUMN drug.drug_code  IS
+    'Drug code';
+COMMENT ON COLUMN drug.drug_name  IS
+    'Drug name';
+COMMENT ON COLUMN drug.drug_pbs IS
+    'Drug PBS';
+alter table drug add constraint drug_pk primary key (drug_code);
+alter table drug
+    add constraint chk_drug_pbs
+        check ( drug_pbs in ( 'Y',
+                              'N' ) );
 
 spool off
 set echo off
