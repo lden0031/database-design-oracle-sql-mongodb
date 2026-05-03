@@ -1,0 +1,81 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="9A446E80-4487-39F1-DC0B-3AE998BFFA7E" name="PHYSICAL_BIN">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 07:58:24 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="rfid_tag" id="E106C7AD-0CE7-DD01-2AFD-F2916327FE22">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 07:58:33 UTC</createdTime>
+<commentInRDBMS><![CDATA[physical bin rfid tag]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>24</dataTypeSize>
+<ownDataTypeParameters>24,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="supp_date" id="C24CFEA5-E4AD-5652-7B17-B2D002F1B130">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 07:59:09 UTC</createdTime>
+<commentInRDBMS><![CDATA[bin supply date]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="replacement_reason" id="3E98A390-B3D6-FD56-F454-8B75F50D9342">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 07:59:38 UTC</createdTime>
+<commentInRDBMS><![CDATA[bin replacement reason]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<listOfValues>
+<valueDef value="Bin Failure" description="Bin Failure"/>
+<valueDef value="Damaged by owner" description="bin damaged by owner"/>
+<valueDef value="Damaged during pickup of waste" description="bin damaged during pickup of waste"/>
+<valueDef value="Stolen" description="bin stolen"/>
+</listOfValues>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="DB2AE118-BEE4-E96D-FE6E-795B5030F0FA" name="PHYSICAL_BIN PK">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 07:58:51 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>E106C7AD-0CE7-DD01-2AFD-F2916327FE22</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
