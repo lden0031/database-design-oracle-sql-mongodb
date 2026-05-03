@@ -1,16 +1,40 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
 <Diagram class="oracle.dbtools.crest.swingui.logical.DPVLogical" name="Logical" id="9E7B2732-335D-342C-D47C-7177A67484D4">
-<createdBy>Linaya</createdBy>
-<modifiedBy>Linaya</modifiedBy>
+<createdBy>lden0031</createdBy>
+<modifiedBy>lden0031</modifiedBy>
 <createdTime>2026-05-03 07:31:34 UTC</createdTime>
 <autoRoute>false</autoRoute>
 <boxInbox>true</boxInbox>
-<showLegend>false</showLegend>
-<showLabels>false</showLabels>
+<showLegend>true</showLegend>
+<showLabels>true</showLabels>
 <showRelAttributes>false</showRelAttributes>
 <gridEnabled>false</gridEnabled>
 <showGrid>false</showGrid>
 <diagramColor>-1</diagramColor>
 <display>false</display>
-<notation>1</notation>
+<notation>2</notation>
+<showAllDetails>false</showAllDetails>
+<showElements>true</showElements>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="28535BDD-7B49-225E-9C27-DBBEE9B460DF" otype="Entity" vid="0D3EC915-238A-960B-6DCC-0F3B0286AA6F">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="132" y="261" width="170" height="110"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.TVLegend" oid="71E9B115-9B48-DEC2-2D53-A7202EEA330A" otype="Legend" vid="C48EEFD6-C6AF-B981-ED73-754E25A2A30F">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="10" y="10" width="232" height="135"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="AC3C6B0D-E9CA-6DF9-1347-2B5ED1691A92" otype="Entity" vid="AA263D8A-BEA7-2B8F-D92F-E764B2E9107F">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="634" y="82" width="170" height="110"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="AD856223-2C28-6953-78DB-FE26AF9BD31F" otype="Entity" vid="8A30FF8E-5527-4E9B-935B-81DC641B9A11">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="246" y="73" width="170" height="110"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="B0A77093-CBB2-AD2B-348B-A9559C393C44" otype="Entity" vid="155D7198-98F4-2712-9B9C-6C04F54BF7F8">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="449" y="75" width="170" height="110"/>
+</OView>
+</objectViews>
 </Diagram>

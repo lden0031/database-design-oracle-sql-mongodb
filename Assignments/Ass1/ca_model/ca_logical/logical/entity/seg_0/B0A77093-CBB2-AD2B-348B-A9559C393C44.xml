@@ -1,0 +1,109 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="B0A77093-CBB2-AD2B-348B-A9559C393C44" name="STREET">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 07:41:49 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="street_id" id="CF589AAE-9ED8-95EC-BA84-2C3F4B61108E">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 07:41:56 UTC</createdTime>
+<commentInRDBMS><![CDATA[street id]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="street_name" id="DC716148-8F3A-D49F-B8F6-6464C5A0C17C">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 07:42:19 UTC</createdTime>
+<commentInRDBMS><![CDATA[street name]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="street_length" id="44821A18-CA67-0B37-80F7-CB1EBD938360">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 07:42:36 UTC</createdTime>
+<commentInRDBMS><![CDATA[street length in meters]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,8,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="street_road_surface_type" id="280BABAF-2204-97FA-9F08-4C188169E0AA">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 07:43:14 UTC</createdTime>
+<commentInRDBMS><![CDATA[street road surface type(asphalt/concrete/unsealed)]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<listOfValues>
+<valueDef value="Asphalt" description="Asphalt road type"/>
+<valueDef value="Concrete" description="Concrete road type"/>
+<valueDef value="Unsealed" description="Unsealed road type"/>
+</listOfValues>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="street_lanes_no" id="8E4840E4-A9D0-932E-3934-583C62E40D5B">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 07:47:11 UTC</createdTime>
+<commentInRDBMS><![CDATA[number of length in street]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="02EFBB1F-215E-4B8E-D98F-BE0C79263337" name="STREET PK">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 07:42:11 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>CF589AAE-9ED8-95EC-BA84-2C3F4B61108E</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

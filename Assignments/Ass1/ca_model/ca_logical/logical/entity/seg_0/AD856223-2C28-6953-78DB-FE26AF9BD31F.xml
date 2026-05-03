@@ -1,0 +1,125 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="AD856223-2C28-6953-78DB-FE26AF9BD31F" name="LOCAL_AUTHORITY">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 07:34:41 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="authority_name" id="CD2AF24C-79EF-FCE8-3B50-1034F44A1FC2">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 07:35:05 UTC</createdTime>
+<commentInRDBMS><![CDATA[name of the local authority]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ceo_given_name" id="FA1ECE38-6E36-5D68-156D-299112A64983">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 07:35:40 UTC</createdTime>
+<commentInRDBMS><![CDATA[ceo given name]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ceo_family_name" id="AB852AB4-4B81-FEC1-B6E6-F954559B5EAC">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 07:36:05 UTC</createdTime>
+<commentInRDBMS><![CDATA[ceo family name]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="contact_tel" id="BDEB631B-8E06-3DCF-1C9D-7C387469E920">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 07:36:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[local authority contact telephone number]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="total_area" id="C3DBD011-218D-091B-653A-B27A156BCACF">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 07:37:08 UTC</createdTime>
+<commentInRDBMS><![CDATA[total area of local authority in square km]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="authority_type" id="2F59F7E8-870C-A44F-9A9C-A0ACFE40C4A1">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 07:38:03 UTC</createdTime>
+<commentInRDBMS><![CDATA[type of the local authority (Borough/City/District Council/Shire/Town)]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<listOfValues>
+<valueDef value="Borough" description="local authority in borough"/>
+<valueDef value="City" description="local authority in City"/>
+<valueDef value="District Council" description="local authority in District Council"/>
+<valueDef value="Shire" description="local authority in Shire"/>
+<valueDef value="Town" description="local authority in Town"/>
+</listOfValues>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="46E42E03-F2AD-D72A-A6B3-A5A48DB78441" name="LOCAL_AUTHORITY PK">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 07:35:26 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>CD2AF24C-79EF-FCE8-3B50-1034F44A1FC2</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
