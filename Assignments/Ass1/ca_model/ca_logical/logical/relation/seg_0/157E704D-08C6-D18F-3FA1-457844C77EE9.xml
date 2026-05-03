@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="property_phy_bin_fk" directorySegmentName="seg_0" id="157E704D-08C6-D18F-3FA1-457844C77EE9">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 12:25:17 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<sourcePk>C91E5CCC-9187-4953-19F0-28AB4325DBCF</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>has a sign</nameOnSource>
+<nameOnTarget> </nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>AC3C6B0D-E9CA-6DF9-1347-2B5ED1691A92</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>9A446E80-4487-39F1-DC0B-3AE998BFFA7E</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="waste_ty_bin_size_fk" directorySegmentName="seg_0" id="7D8F2E86-2724-9873-80F3-AD9628913A2A">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 12:28:57 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<sourcePk>E39663FE-B135-4769-EA41-3007686EAF9F</sourcePk>
+<identifying>true</identifying>
+<nameOnSource>has size</nameOnSource>
+<nameOnTarget> </nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>AC8BBDDD-06BD-F746-7572-AC6DC507FA3B</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>A690C844-984A-6FF7-77BC-C030974E0B0D</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

@@ -44,6 +44,22 @@
 <dataTypeScale>2</dataTypeScale>
 <ownDataTypeParameters>,7,2</ownDataTypeParameters>
 </Attribute>
+<Attribute name="waste_type_id" id="4AC5B896-266D-F5C3-EE81-6C9FD8D2FA89">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 12:28:57 UTC</createdTime>
+<commentInRDBMS><![CDATA[waste type id]]></commentInRDBMS>
+<generatorID>7D8F2E86-2724-9873-80F3-AD9628913A2A</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<referedAttribute>E334C4F6-D09B-F980-5132-82CFA383007B</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="DB2AFC0D-8CFA-1678-FA74-4FA3D5BA70FB" name="BIN_SIZE PK">
@@ -56,6 +72,7 @@
 <pk>true</pk>
 <usedAttributes>
 <attributeRef>48CEBC72-D22B-FB9F-2BD5-6ED2A120BB2F</attributeRef>
+<attributeRef>4AC5B896-266D-F5C3-EE81-6C9FD8D2FA89</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>

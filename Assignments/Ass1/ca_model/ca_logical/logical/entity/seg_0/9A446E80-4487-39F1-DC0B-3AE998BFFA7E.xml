@@ -63,6 +63,54 @@
 </listOfValues>
 <ownDataTypeParameters>50,,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="property_id" id="00B864E8-286C-7A1A-A7BC-0EEB3E016EC9">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 12:25:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[property id(surrogate key )]]></commentInRDBMS>
+<generatorID>157E704D-08C6-D18F-3FA1-457844C77EE9</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<referedAttribute>920D4B17-682D-5763-F0FC-AA7C12C1D32C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="street_id" id="9B47E609-3171-3C2E-4A57-43F2EC577D3F">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 12:25:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[street id]]></commentInRDBMS>
+<generatorID>157E704D-08C6-D18F-3FA1-457844C77EE9</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<referedAttribute>21841841-3314-4B02-9A09-0F095D92F5DF</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="authority_name" id="0B1E24CB-8451-CF7B-A57E-F8EBAE3F5986">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 12:25:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[name of the local authority]]></commentInRDBMS>
+<generatorID>157E704D-08C6-D18F-3FA1-457844C77EE9</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<referedAttribute>3AC3E714-B6F8-850D-AC67-121ACE3903AF</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="DB2AE118-BEE4-E96D-FE6E-795B5030F0FA" name="PHYSICAL_BIN PK">

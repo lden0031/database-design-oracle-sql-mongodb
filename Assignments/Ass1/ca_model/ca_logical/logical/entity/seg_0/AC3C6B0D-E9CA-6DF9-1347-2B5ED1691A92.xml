@@ -43,6 +43,38 @@
 <dataTypePrecision>5</dataTypePrecision>
 <ownDataTypeParameters>,5,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="street_id" id="21841841-3314-4B02-9A09-0F095D92F5DF">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 12:22:01 UTC</createdTime>
+<commentInRDBMS><![CDATA[street id]]></commentInRDBMS>
+<generatorID>1E7F2C5C-7A9C-FA61-94E0-57CA0C4EAF03</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<referedAttribute>CF589AAE-9ED8-95EC-BA84-2C3F4B61108E</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="authority_name" id="3AC3E714-B6F8-850D-AC67-121ACE3903AF">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 12:22:01 UTC</createdTime>
+<commentInRDBMS><![CDATA[name of the local authority]]></commentInRDBMS>
+<generatorID>1E7F2C5C-7A9C-FA61-94E0-57CA0C4EAF03</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<referedAttribute>97473BA7-F8EF-C70D-8511-73CCE17D7452</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="C91E5CCC-9187-4953-19F0-28AB4325DBCF" name="PROPERTY PK">
@@ -55,6 +87,8 @@
 <pk>true</pk>
 <usedAttributes>
 <attributeRef>920D4B17-682D-5763-F0FC-AA7C12C1D32C</attributeRef>
+<attributeRef>21841841-3314-4B02-9A09-0F095D92F5DF</attributeRef>
+<attributeRef>3AC3E714-B6F8-850D-AC67-121ACE3903AF</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>

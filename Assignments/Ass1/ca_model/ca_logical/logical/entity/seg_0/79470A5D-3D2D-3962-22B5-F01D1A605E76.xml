@@ -69,6 +69,22 @@
 <dataTypeSize>20</dataTypeSize>
 <ownDataTypeParameters>20,,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="authority_name" id="07DD6605-4E44-DD02-C548-57EDC583AAE9">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 11:52:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[name of the local authority]]></commentInRDBMS>
+<generatorID>AD9DFB46-370C-1D21-6861-74A8A8C57405</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<referedAttribute>CD2AF24C-79EF-FCE8-3B50-1034F44A1FC2</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="204D7B3C-C6A0-41D1-6836-F0E679AA0347" name="CONTRACT PK">

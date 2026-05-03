@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="local_auth_str_fk" directorySegmentName="seg_0" id="3AF32725-C07A-BF18-FBBC-2573E7876669">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 11:49:03 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<sourcePk>46E42E03-F2AD-D72A-A6B3-A5A48DB78441</sourcePk>
+<identifying>true</identifying>
+<nameOnSource>manages</nameOnSource>
+<nameOnTarget> </nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>AD856223-2C28-6953-78DB-FE26AF9BD31F</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>B0A77093-CBB2-AD2B-348B-A9559C393C44</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
