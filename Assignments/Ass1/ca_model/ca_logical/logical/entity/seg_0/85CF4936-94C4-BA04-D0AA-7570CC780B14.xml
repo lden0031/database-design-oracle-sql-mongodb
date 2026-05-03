@@ -15,21 +15,6 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="collection_cost" id="7B143999-5CB8-8BBB-29BB-3C7C97819EAB">
-<createdBy>Linaya</createdBy>
-<createdTime>2026-05-03 07:56:49 UTC</createdTime>
-<commentInRDBMS><![CDATA[collection cost per KGs]]></commentInRDBMS>
-<ownerDesignName>ca_logical</ownerDesignName>
-<engineerTo>
-<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
-</engineerTo>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>7</dataTypePrecision>
-<dataTypeScale>2</dataTypeScale>
-<ownDataTypeParameters>,7,2</ownDataTypeParameters>
-</Attribute>
 <Attribute name="contract_no" id="45DB7F7F-AB24-FA7D-B67D-0398DE9A18D8">
 <createdBy>Linaya</createdBy>
 <createdTime>2026-05-03 12:31:26 UTC</createdTime>
@@ -46,6 +31,37 @@
 <dataTypePrecision>7</dataTypePrecision>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="waste_type_id" id="64E1C8FE-A3DF-F639-79D9-B37C158AD4E4">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 12:44:47 UTC</createdTime>
+<commentInRDBMS><![CDATA[waste type id]]></commentInRDBMS>
+<generatorID>38975402-63F1-839C-1A08-440DD5232BBE</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<referedAttribute>E334C4F6-D09B-F980-5132-82CFA383007B</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="collection_cost" id="7B143999-5CB8-8BBB-29BB-3C7C97819EAB">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 07:56:49 UTC</createdTime>
+<commentInRDBMS><![CDATA[collection cost per KGs]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,7,2</ownDataTypeParameters>
+</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="C2E2C701-2C20-33B2-94B6-40333BE4EEE6" name="CONTRACT_WASTE_TYPE PK">
@@ -58,6 +74,7 @@
 <pk>true</pk>
 <usedAttributes>
 <attributeRef>45DB7F7F-AB24-FA7D-B67D-0398DE9A18D8</attributeRef>
+<attributeRef>64E1C8FE-A3DF-F639-79D9-B37C158AD4E4</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>

@@ -29,20 +29,6 @@
 <dataTypePrecision>10</dataTypePrecision>
 <ownDataTypeParameters>,10,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="street_no" id="687CB54C-EAE4-BA62-F080-A0C6F961EEA2">
-<createdBy>Linaya</createdBy>
-<createdTime>2026-05-03 07:48:39 UTC</createdTime>
-<commentInRDBMS><![CDATA[street number]]></commentInRDBMS>
-<ownerDesignName>ca_logical</ownerDesignName>
-<engineerTo>
-<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
-</engineerTo>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>5</dataTypePrecision>
-<ownDataTypeParameters>,5,</ownDataTypeParameters>
-</Attribute>
 <Attribute name="street_id" id="21841841-3314-4B02-9A09-0F095D92F5DF">
 <createdBy>Linaya</createdBy>
 <createdTime>2026-05-03 12:22:01 UTC</createdTime>
@@ -75,6 +61,20 @@
 <dataTypeSize>50</dataTypeSize>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="street_no" id="687CB54C-EAE4-BA62-F080-A0C6F961EEA2">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 07:48:39 UTC</createdTime>
+<commentInRDBMS><![CDATA[street number]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<ownDataTypeParameters>,5,</ownDataTypeParameters>
+</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="C91E5CCC-9187-4953-19F0-28AB4325DBCF" name="PROPERTY PK">
@@ -87,6 +87,18 @@
 <pk>true</pk>
 <usedAttributes>
 <attributeRef>920D4B17-682D-5763-F0FC-AA7C12C1D32C</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="83865CEF-7C94-5D00-18FD-48E963D49268" name="PROPERTY_NK">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 12:39:26 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<newElementsIDs>687CB54C-EAE4-BA62-F080-A0C6F961EEA2,1E7F2C5C-7A9C-FA61-94E0-57CA0C4EAF03,08D2C071-F89D-C943-E3D6-ACBC0CA39996</newElementsIDs>
+<usedAttributes>
+<attributeRef>687CB54C-EAE4-BA62-F080-A0C6F961EEA2</attributeRef>
 <attributeRef>21841841-3314-4B02-9A09-0F095D92F5DF</attributeRef>
 <attributeRef>3AC3E714-B6F8-850D-AC67-121ACE3903AF</attributeRef>
 </usedAttributes>

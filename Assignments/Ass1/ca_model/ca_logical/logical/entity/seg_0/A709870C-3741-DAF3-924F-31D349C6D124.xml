@@ -29,6 +29,40 @@
 <dataTypePrecision>10</dataTypePrecision>
 <ownDataTypeParameters>,10,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="collection_id" id="59671E98-C8C6-CA28-B19E-C71E334BFEF0">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 12:35:21 UTC</createdTime>
+<commentInRDBMS><![CDATA[collection id(surrogate key)]]></commentInRDBMS>
+<generatorID>6FB881A7-02EA-5256-80D1-B8947E99073D</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>ECA5A7E8-A0C2-CB7E-217D-88A21C011665</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rfid_tag" id="053D4B19-D7E7-F574-4287-886C54215865">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 12:36:05 UTC</createdTime>
+<commentInRDBMS><![CDATA[physical bin rfid tag]]></commentInRDBMS>
+<generatorID>686EE4DE-D5EB-5CBD-EC60-62C4006EC634</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>E106C7AD-0CE7-DD01-2AFD-F2916327FE22</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>24</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 <Attribute name="collected_kgs" id="D324A613-A47E-A6CB-976F-BCF7B6C87DA3">
 <createdBy>Linaya</createdBy>
 <createdTime>2026-05-03 08:06:50 UTC</createdTime>

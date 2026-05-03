@@ -29,6 +29,57 @@
 <dataTypePrecision>10</dataTypePrecision>
 <ownDataTypeParameters>,10,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="truck_vin" id="DB8FC4DE-D05F-2A91-F570-91DAD020FCB7">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 12:34:40 UTC</createdTime>
+<commentInRDBMS><![CDATA[truck vehicle identification number]]></commentInRDBMS>
+<generatorID>90003F5B-0CE2-1715-9457-93E7DC6A3CD8</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>697000CB-5B35-6C0D-CEF5-FFA911965531</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="contract_no" id="FC2E54FE-7F74-DF33-6652-96ACC4C32835">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:17:42 UTC</createdTime>
+<commentInRDBMS><![CDATA[contract number]]></commentInRDBMS>
+<generatorID>7DC9F348-1542-3ED6-1D13-B25F38A78621</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>45DB7F7F-AB24-FA7D-B67D-0398DE9A18D8</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="waste_type_id" id="9612CF9A-002F-7667-8E88-E49D730FB48F">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:17:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[waste type id]]></commentInRDBMS>
+<generatorID>7DC9F348-1542-3ED6-1D13-B25F38A78621</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>64E1C8FE-A3DF-F639-79D9-B37C158AD4E4</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 <Attribute name="collection_date" id="C231FFA1-416A-9E16-99DA-75FA5274A1E3">
 <createdBy>Linaya</createdBy>
 <createdTime>2026-05-03 08:05:47 UTC</createdTime>

@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="truck_coll_fk" directorySegmentName="seg_0" id="90003F5B-0CE2-1715-9457-93E7DC6A3CD8">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 12:34:40 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<sourcePk>AA7C4D9D-98E6-5130-122E-C59952B31492</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>performs</nameOnSource>
+<nameOnTarget> </nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>0E6F835D-EEBE-F9A2-0623-900894870563</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>4EBFD762-DDDD-20E8-D4D4-7DC5E57EE423</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

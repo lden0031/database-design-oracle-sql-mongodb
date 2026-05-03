@@ -29,6 +29,22 @@
 <dataTypePrecision>7</dataTypePrecision>
 <ownDataTypeParameters>,7,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="authority_name" id="07DD6605-4E44-DD02-C548-57EDC583AAE9">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 11:52:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[name of the local authority]]></commentInRDBMS>
+<generatorID>AD9DFB46-370C-1D21-6861-74A8A8C57405</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<referedAttribute>CD2AF24C-79EF-FCE8-3B50-1034F44A1FC2</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 <Attribute name="start_date" id="749BCAF4-8E53-2DF4-0865-D28040298989">
 <createdBy>Linaya</createdBy>
 <createdTime>2026-05-03 07:54:36 UTC</createdTime>
@@ -68,22 +84,6 @@
 <logicalDatatype>LOGDT024</logicalDatatype>
 <dataTypeSize>20</dataTypeSize>
 <ownDataTypeParameters>20,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="authority_name" id="07DD6605-4E44-DD02-C548-57EDC583AAE9">
-<createdBy>Linaya</createdBy>
-<createdTime>2026-05-03 11:52:50 UTC</createdTime>
-<commentInRDBMS><![CDATA[name of the local authority]]></commentInRDBMS>
-<generatorID>AD9DFB46-370C-1D21-6861-74A8A8C57405</generatorID>
-<ownerDesignName>ca_logical</ownerDesignName>
-<engineerTo>
-<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
-</engineerTo>
-<referedAttribute>CD2AF24C-79EF-FCE8-3B50-1034F44A1FC2</referedAttribute>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>50</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">

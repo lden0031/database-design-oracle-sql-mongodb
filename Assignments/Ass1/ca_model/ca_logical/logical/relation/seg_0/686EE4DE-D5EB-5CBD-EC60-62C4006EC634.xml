@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="phy_bin_bin_coll_fk" directorySegmentName="seg_0" id="686EE4DE-D5EB-5CBD-EC60-62C4006EC634">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 12:36:05 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<sourcePk>DB2AE118-BEE4-E96D-FE6E-795B5030F0FA</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>recorded in</nameOnSource>
+<nameOnTarget> </nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>9A446E80-4487-39F1-DC0B-3AE998BFFA7E</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>A709870C-3741-DAF3-924F-31D349C6D124</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

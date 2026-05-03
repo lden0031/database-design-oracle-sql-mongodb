@@ -29,6 +29,54 @@
 <dataTypeSize>24</dataTypeSize>
 <ownDataTypeParameters>24,,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="property_id" id="00B864E8-286C-7A1A-A7BC-0EEB3E016EC9">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 12:25:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[property id(surrogate key )]]></commentInRDBMS>
+<generatorID>157E704D-08C6-D18F-3FA1-457844C77EE9</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<referedAttribute>920D4B17-682D-5763-F0FC-AA7C12C1D32C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="contract_no" id="476CBAE3-132F-2345-355E-C0B0D3E4C2C6">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:21:38 UTC</createdTime>
+<commentInRDBMS><![CDATA[contract number]]></commentInRDBMS>
+<generatorID>BDFDAE0E-8D59-D6A3-6150-610A023883A9</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<referedAttribute>822262DD-4289-2417-3A99-FF4D8DDE643F</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="waste_type_id" id="3D9DF6FC-DF68-E876-8909-79DD29099049">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:21:38 UTC</createdTime>
+<commentInRDBMS><![CDATA[waste type id]]></commentInRDBMS>
+<generatorID>BDFDAE0E-8D59-D6A3-6150-610A023883A9</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<referedAttribute>4DC2E503-1818-EEC0-828E-FD1945B455AF</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 <Attribute name="supp_date" id="C24CFEA5-E4AD-5652-7B17-B2D002F1B130">
 <createdBy>Linaya</createdBy>
 <createdTime>2026-05-03 07:59:09 UTC</createdTime>
@@ -62,54 +110,6 @@
 <valueDef value="Stolen" description="bin stolen"/>
 </listOfValues>
 <ownDataTypeParameters>50,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="property_id" id="00B864E8-286C-7A1A-A7BC-0EEB3E016EC9">
-<createdBy>Linaya</createdBy>
-<createdTime>2026-05-03 12:25:17 UTC</createdTime>
-<commentInRDBMS><![CDATA[property id(surrogate key )]]></commentInRDBMS>
-<generatorID>157E704D-08C6-D18F-3FA1-457844C77EE9</generatorID>
-<ownerDesignName>ca_logical</ownerDesignName>
-<engineerTo>
-<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
-</engineerTo>
-<referedAttribute>920D4B17-682D-5763-F0FC-AA7C12C1D32C</referedAttribute>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>10</dataTypePrecision>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="street_id" id="9B47E609-3171-3C2E-4A57-43F2EC577D3F">
-<createdBy>Linaya</createdBy>
-<createdTime>2026-05-03 12:25:17 UTC</createdTime>
-<commentInRDBMS><![CDATA[street id]]></commentInRDBMS>
-<generatorID>157E704D-08C6-D18F-3FA1-457844C77EE9</generatorID>
-<ownerDesignName>ca_logical</ownerDesignName>
-<engineerTo>
-<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
-</engineerTo>
-<referedAttribute>21841841-3314-4B02-9A09-0F095D92F5DF</referedAttribute>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT019</logicalDatatype>
-<dataTypePrecision>7</dataTypePrecision>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
-</Attribute>
-<Attribute name="authority_name" id="0B1E24CB-8451-CF7B-A57E-F8EBAE3F5986">
-<createdBy>Linaya</createdBy>
-<createdTime>2026-05-03 12:25:17 UTC</createdTime>
-<commentInRDBMS><![CDATA[name of the local authority]]></commentInRDBMS>
-<generatorID>157E704D-08C6-D18F-3FA1-457844C77EE9</generatorID>
-<ownerDesignName>ca_logical</ownerDesignName>
-<engineerTo>
-<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
-</engineerTo>
-<referedAttribute>3AC3E714-B6F8-850D-AC67-121ACE3903AF</referedAttribute>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT024</logicalDatatype>
-<dataTypeSize>50</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">

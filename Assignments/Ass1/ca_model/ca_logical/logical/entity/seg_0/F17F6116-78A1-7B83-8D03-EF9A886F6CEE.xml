@@ -15,6 +15,54 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="waste_type_id" id="4DC2E503-1818-EEC0-828E-FD1945B455AF">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:21:27 UTC</createdTime>
+<commentInRDBMS><![CDATA[waste type id]]></commentInRDBMS>
+<generatorID>212D0E0C-8F33-818E-B1E0-F3256A890CCF</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<referedAttribute>64E1C8FE-A3DF-F639-79D9-B37C158AD4E4</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="contract_no" id="822262DD-4289-2417-3A99-FF4D8DDE643F">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:21:27 UTC</createdTime>
+<commentInRDBMS><![CDATA[contract number]]></commentInRDBMS>
+<generatorID>212D0E0C-8F33-818E-B1E0-F3256A890CCF</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<referedAttribute>45DB7F7F-AB24-FA7D-B67D-0398DE9A18D8</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="bin_size_id" id="39D97D67-6B69-1454-D656-C2365943237A">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:18:14 UTC</createdTime>
+<commentInRDBMS><![CDATA[bin size id (surrogate key)]]></commentInRDBMS>
+<generatorID>F5FF3216-DAD7-69A5-5B23-E5222A06E8CF</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<referedAttribute>D1C5A916-D10C-DAA4-B807-1AAD7E8F37B6</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 <Attribute name="contract_supply_cost" id="678D04BC-DACA-123A-F266-885AEF5E0986">
 <createdBy>Linaya</createdBy>
 <createdTime>2026-05-03 07:57:42 UTC</createdTime>
@@ -31,4 +79,19 @@
 <ownDataTypeParameters>,7,2</ownDataTypeParameters>
 </Attribute>
 </attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="61FCBBCF-EB14-6073-B4E8-C54E8D47CBAB" name="CONTRACT_BIN_TYPE PK">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 12:50:00 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>822262DD-4289-2417-3A99-FF4D8DDE643F</attributeRef>
+<attributeRef>4DC2E503-1818-EEC0-828E-FD1945B455AF</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
 </Entity>
