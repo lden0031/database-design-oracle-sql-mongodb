@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="ca_logical" id="DD4442B5-0788-8331-C349-E36C7566B97B" version="3.5">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 07:28:27 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>DD4442B5-0788-8331-C349-E36C7566B97B</designId>
+</OSDM_Design>
