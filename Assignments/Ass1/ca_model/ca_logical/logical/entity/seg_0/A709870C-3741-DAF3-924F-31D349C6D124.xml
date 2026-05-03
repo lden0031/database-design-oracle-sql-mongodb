@@ -1,0 +1,81 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="A709870C-3741-DAF3-924F-31D349C6D124" name="BIN_COLLECTION">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 08:06:17 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="bin_collection_id" id="3B1874D0-5997-D4DB-7D52-BA2C3B61269D">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 08:06:24 UTC</createdTime>
+<commentInRDBMS><![CDATA[bin collection id(surrogate key)]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="collected_kgs" id="D324A613-A47E-A6CB-976F-BCF7B6C87DA3">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 08:06:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[bin collected kgs]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,6,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="overweight" id="0ECE5DEF-A888-4A75-10D6-CD59B731439D">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 08:07:28 UTC</createdTime>
+<commentInRDBMS><![CDATA[overweight(Y/N)]]></commentInRDBMS>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<listOfValues>
+<valueDef value="N" description="not overwoght"/>
+<valueDef value="Y" description="overwighted"/>
+</listOfValues>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="503A087F-6B9F-ACEB-17CA-57C7DB551A4B" name="BIN_COLLECTION PK">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 08:06:36 UTC</createdTime>
+<ownerDesignName>ca_logical</ownerDesignName>
+<engineerTo>
+<item key="1B2CFB2C-0348-A323-A472-99FE1280DA16" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>3B1874D0-5997-D4DB-7D52-BA2C3B61269D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
