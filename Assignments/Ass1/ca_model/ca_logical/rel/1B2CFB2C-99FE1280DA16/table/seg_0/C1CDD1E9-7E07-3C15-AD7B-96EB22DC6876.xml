@@ -1,0 +1,111 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C1CDD1E9-7E07-3C15-AD7B-96EB22DC6876" name="PROPERTY">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>AC3C6B0D-E9CA-6DF9-1347-2B5ED1691A92</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="property_id" id="709E0E78-671D-9E4F-BB92-8757630EDE20">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[property id(surrogate key )]]></commentInRDBMS>
+<generatorID>920D4B17-682D-5763-F0FC-AA7C12C1D32C</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="street_id" id="81D0CFB8-5895-F125-B33C-87A98256EF6F">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[street id]]></commentInRDBMS>
+<generatorID>21841841-3314-4B02-9A09-0F095D92F5DF</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D4F858F2-3675-4B4A-78BF-556E3AD9EB30" referredColumn="D7BC96CE-2517-DA4D-EE27-DEC93812A2E8"/>
+</associations>
+</Column>
+<Column name="authority_name" id="0BC00FCE-D695-ADE3-74AD-1FB569FC4273">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[name of the local authority]]></commentInRDBMS>
+<generatorID>3AC3E714-B6F8-850D-AC67-121ACE3903AF</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D4F858F2-3675-4B4A-78BF-556E3AD9EB30" referredColumn="3AA1CA01-0BAF-F30F-2268-9C20CE1383F7"/>
+</associations>
+</Column>
+<Column name="street_no" id="DE51DF50-57C4-682E-02D2-644DAC8F5E84">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[street number]]></commentInRDBMS>
+<generatorID>687CB54C-EAE4-BA62-F080-A0C6F961EEA2</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<ownDataTypeParameters>,5,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="59098E95-7D6F-89EB-B2A3-27E0B2604384" name="PROPERTY_PK">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>C91E5CCC-9187-4953-19F0-28AB4325DBCF</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="709E0E78-671D-9E4F-BB92-8757630EDE20"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BCBFB5DA-2728-42A4-F949-8E9C56B3D099" name="PROPERTY_NK">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>83865CEF-7C94-5D00-18FD-48E963D49268</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DE51DF50-57C4-682E-02D2-644DAC8F5E84"/>
+<colUsage columnID="81D0CFB8-5895-F125-B33C-87A98256EF6F"/>
+<colUsage columnID="0BC00FCE-D695-ADE3-74AD-1FB569FC4273"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8A1391F2-E4D3-C84C-9B5F-AB45AD2C04D1" name="str_property_fk">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>1E7F2C5C-7A9C-FA61-94E0-57CA0C4EAF03</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="81D0CFB8-5895-F125-B33C-87A98256EF6F"/>
+<colUsage columnID="0BC00FCE-D695-ADE3-74AD-1FB569FC4273"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

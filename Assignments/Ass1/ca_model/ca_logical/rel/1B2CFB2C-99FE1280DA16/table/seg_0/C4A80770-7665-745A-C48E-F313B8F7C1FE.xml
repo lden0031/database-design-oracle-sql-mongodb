@@ -1,0 +1,104 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C4A80770-7665-745A-C48E-F313B8F7C1FE" name="CONTRACT">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>79470A5D-3D2D-3962-22B5-F01D1A605E76</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="contract_no" id="D0EB90B6-5D98-D4C4-FFE6-ECCCDF3C42A6">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[contract number]]></commentInRDBMS>
+<generatorID>5E24E600-8004-CA4D-CF24-EB5741A8B26D</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="authority_name" id="410FEA02-441C-3CAC-AAA5-E913176B5C7F">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[name of the local authority]]></commentInRDBMS>
+<generatorID>07DD6605-4E44-DD02-C548-57EDC583AAE9</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9FC47073-D324-AEF3-A72E-F9197AE42F15" referredColumn="D19E9BF9-1C83-39CB-E115-A8E48D51B3FB"/>
+</associations>
+</Column>
+<Column name="start_date" id="319D9ECD-E17B-322C-17A9-544A9EEB0E5A">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[contract start date]]></commentInRDBMS>
+<generatorID>749BCAF4-8E53-2DF4-0865-D28040298989</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="end_date" id="C47EA2C0-8079-5673-B65F-C1F43531A469">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[contract end date]]></commentInRDBMS>
+<generatorID>7F456CE4-B7C4-9124-ECC8-9FB8DEEE09C2</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="collection_freq" id="7AAF48A6-E7AF-D040-76FC-79947BF48FAB">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[contract collection frequency]]></commentInRDBMS>
+<generatorID>20D62097-F2C0-4B09-6AF9-1CF2505D7060</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B19A5090-670C-DA4B-9C0A-8A87707BC478" name="CONTRACT_PK">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>204D7B3C-C6A0-41D1-6836-F0E679AA0347</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D0EB90B6-5D98-D4C4-FFE6-ECCCDF3C42A6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F112DF12-7677-33C8-470F-14547C049550" name="local_auth_contract_fk">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>AD9DFB46-370C-1D21-6861-74A8A8C57405</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="410FEA02-441C-3CAC-AAA5-E913176B5C7F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

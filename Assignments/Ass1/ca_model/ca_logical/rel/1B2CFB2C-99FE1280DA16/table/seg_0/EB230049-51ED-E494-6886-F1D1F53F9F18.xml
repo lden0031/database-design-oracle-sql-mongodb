@@ -1,0 +1,129 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="EB230049-51ED-E494-6886-F1D1F53F9F18" name="BIN_COLLECTION">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>A709870C-3741-DAF3-924F-31D349C6D124</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="bin_collection_id" id="67539BAC-D2FA-3820-1A16-616DD5CB4BC2">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[bin collection id(surrogate key)]]></commentInRDBMS>
+<generatorID>3B1874D0-5997-D4DB-7D52-BA2C3B61269D</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="collection_id" id="F7BA816E-87AC-67BA-035A-D9F890591C04">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[collection id(surrogate key)]]></commentInRDBMS>
+<generatorID>59671E98-C8C6-CA28-B19E-C71E334BFEF0</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="FE7E9B5E-F0FD-5977-4090-1DEECBD3E992" referredColumn="B5618122-EACD-1A69-E208-327EE7FE2DEB"/>
+</associations>
+</Column>
+<Column name="rfid_tag" id="8C416727-2510-1F47-34A1-0BE253CA491A">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[physical bin rfid tag]]></commentInRDBMS>
+<generatorID>053D4B19-D7E7-F574-4287-886C54215865</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>24</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4011E4DF-77E8-136A-59A3-1D0B08C486EB" referredColumn="0BF3228D-38AE-9F53-3544-3C8A1AA85AC7"/>
+</associations>
+</Column>
+<Column name="collected_kgs" id="88B4D39A-D698-CA63-B3C0-F402B92CF763">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[bin collected kgs]]></commentInRDBMS>
+<generatorID>D324A613-A47E-A6CB-976F-BCF7B6C87DA3</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,6,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="overweight" id="2C364E84-4B09-9E79-6086-9289170754AD">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[overweight(Y/N)]]></commentInRDBMS>
+<generatorID>0ECE5DEF-A888-4A75-10D6-CD59B731439D</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<listOfValues>
+<valueDef value="N" description="not overwoght"/>
+<valueDef value="Y" description="overwighted"/>
+</listOfValues>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="C9DB2F1F-7D1C-BF91-5002-969065EBAFD8" name="BIN_COLLECTION_PK">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>503A087F-6B9F-ACEB-17CA-57C7DB551A4B</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="67539BAC-D2FA-3820-1A16-616DD5CB4BC2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="05C98517-77D9-10B7-F2E7-3F3BDC4ABAF0" name="coll_bin_coll_fk">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>6FB881A7-02EA-5256-80D1-B8947E99073D</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F7BA816E-87AC-67BA-035A-D9F890591C04"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6D423BBE-210F-2AB8-5A07-A2FC70E6194C" name="phy_bin_bin_coll_fk">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>686EE4DE-D5EB-5CBD-EC60-62C4006EC634</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8C416727-2510-1F47-34A1-0BE253CA491A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

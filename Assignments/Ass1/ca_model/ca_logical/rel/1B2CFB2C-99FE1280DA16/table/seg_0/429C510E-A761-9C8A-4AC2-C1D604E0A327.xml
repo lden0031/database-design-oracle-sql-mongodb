@@ -1,0 +1,97 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="429C510E-A761-9C8A-4AC2-C1D604E0A327" name="CONTRACT_WASTE_TYPE">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>85CF4936-94C4-BA04-D0AA-7570CC780B14</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="contract_no" id="1F291BD3-1E07-319C-AB66-91BB6BBC2AF4">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[contract number]]></commentInRDBMS>
+<generatorID>45DB7F7F-AB24-FA7D-B67D-0398DE9A18D8</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="33382592-23D7-C8CE-F854-E0996CEF6F6C" referredColumn="D0EB90B6-5D98-D4C4-FFE6-ECCCDF3C42A6"/>
+</associations>
+</Column>
+<Column name="waste_type_id" id="51F99971-6E52-3509-745C-1DDFEB931FE7">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[waste type id]]></commentInRDBMS>
+<generatorID>64E1C8FE-A3DF-F639-79D9-B37C158AD4E4</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="08086D41-9496-01A0-7F24-435DAE1304A7" referredColumn="AD918510-B23A-BEF6-C994-3AD9DDE6C922"/>
+</associations>
+</Column>
+<Column name="collection_cost" id="D5108F15-9B67-2994-B0F2-3F00A31C5074">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[collection cost per KGs]]></commentInRDBMS>
+<generatorID>7B143999-5CB8-8BBB-29BB-3C7C97819EAB</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,7,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3F552DFD-6284-BD25-C3EC-7E6E2580231A" name="CONTRACT_WASTE_TYPE_PK">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>C2E2C701-2C20-33B2-94B6-40333BE4EEE6</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1F291BD3-1E07-319C-AB66-91BB6BBC2AF4"/>
+<colUsage columnID="51F99971-6E52-3509-745C-1DDFEB931FE7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5B32EDCA-8696-250B-18B3-57EB6A2DC66E" name="ctr_ctr_ws_ty_fk">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>84502941-C579-8784-3D45-CEAF06C9AEF2</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1F291BD3-1E07-319C-AB66-91BB6BBC2AF4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="815DE226-4442-E890-D54D-DEEF2E7397B4" name="ws_ty_ctr_ws_ty_fk">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>38975402-63F1-839C-1A08-440DD5232BBE</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="51F99971-6E52-3509-745C-1DDFEB931FE7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

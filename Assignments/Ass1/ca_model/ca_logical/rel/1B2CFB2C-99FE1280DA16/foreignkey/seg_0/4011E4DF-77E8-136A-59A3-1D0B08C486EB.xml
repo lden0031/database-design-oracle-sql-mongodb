@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="4011E4DF-77E8-136A-59A3-1D0B08C486EB" containerWithKeyObject="EB230049-51ED-E494-6886-F1D1F53F9F18" localFKIndex="6D423BBE-210F-2AB8-5A07-A2FC70E6194C" name="phy_bin_bin_coll_fk">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>686EE4DE-D5EB-5CBD-EC60-62C4006EC634</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<referredTableLongName>PHYSICAL_BIN</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>BE923692-5D09-A311-ADE9-0D5AEE5A69E4</referredTableID>
+<keyObject>1AE71780-8B02-438A-F986-3505C5D64382</keyObject>
+<referredKeyID>1AE71780-8B02-438A-F986-3505C5D64382</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>rfid_tag</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

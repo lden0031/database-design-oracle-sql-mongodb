@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="E20DF57C-AE23-5D4A-97D9-AA650F6470DA" containerWithKeyObject="8D302AB6-86E1-CDEE-EF1A-ECDEAADC626B" localFKIndex="BE4911AA-E8A6-0939-4F93-6D093F4949F3" name="property_owner_fk_PROPERTY_FK">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>08D2C071-F89D-C943-E3D6-ACBC0CA39996</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<referredTableLongName>PROPERTY</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>C1CDD1E9-7E07-3C15-AD7B-96EB22DC6876</referredTableID>
+<keyObject>59098E95-7D6F-89EB-B2A3-27E0B2604384</keyObject>
+<referredKeyID>59098E95-7D6F-89EB-B2A3-27E0B2604384</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>property_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

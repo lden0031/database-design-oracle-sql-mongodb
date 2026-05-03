@@ -1,0 +1,106 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="395FE08A-406A-5A61-B174-5DD4097064D6" name="BIN_SIZE">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>A690C844-984A-6FF7-77BC-C030974E0B0D</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="bin_size_id" id="5EAE92A7-DA39-CB4C-FCD6-2D6EED0AE462">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[bin size id (surrogate key)]]></commentInRDBMS>
+<generatorID>D1C5A916-D10C-DAA4-B807-1AAD7E8F37B6</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="waste_type_id" id="A56B0EED-687B-459A-1A3B-A862F008BB23">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[waste type id]]></commentInRDBMS>
+<generatorID>4AC5B896-266D-F5C3-EE81-6C9FD8D2FA89</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="6A7B4DBC-847F-C0F8-314B-3C17AF435B9F" referredColumn="AD918510-B23A-BEF6-C994-3AD9DDE6C922"/>
+</associations>
+</Column>
+<Column name="bin_size" id="E43530C3-1D8C-9AC9-D89A-22697FF9FD29">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[bin size]]></commentInRDBMS>
+<generatorID>48CEBC72-D22B-FB9F-2BD5-6ED2A120BB2F</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="standard_supply_cost" id="A8BF68AE-877A-0E6F-E379-5B725335B541">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[standard bin supply cost]]></commentInRDBMS>
+<generatorID>10913409-E071-A114-61BE-B4D9F8D59226</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,7,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="77E8C839-A0D7-9ABC-CD0C-1E50527FB643" name="BIN_SIZE_PK">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>DB2AFC0D-8CFA-1678-FA74-4FA3D5BA70FB</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5EAE92A7-DA39-CB4C-FCD6-2D6EED0AE462"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B6EB09AA-73E6-6DB5-E8BA-907BBF748F83" name="Key_2">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>92966274-E13C-0E7D-028F-82F375626B45</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A56B0EED-687B-459A-1A3B-A862F008BB23"/>
+<colUsage columnID="E43530C3-1D8C-9AC9-D89A-22697FF9FD29"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A17EEF53-1AA3-6AE7-4288-9ED00E5496AC" name="waste_ty_bin_size_fk">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>7D8F2E86-2724-9873-80F3-AD9628913A2A</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A56B0EED-687B-459A-1A3B-A862F008BB23"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

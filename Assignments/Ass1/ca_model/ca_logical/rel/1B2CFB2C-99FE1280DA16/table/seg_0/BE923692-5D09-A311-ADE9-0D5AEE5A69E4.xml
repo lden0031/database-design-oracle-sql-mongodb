@@ -1,0 +1,145 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="BE923692-5D09-A311-ADE9-0D5AEE5A69E4" name="PHYSICAL_BIN">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>9A446E80-4487-39F1-DC0B-3AE998BFFA7E</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rfid_tag" id="0BF3228D-38AE-9F53-3544-3C8A1AA85AC7">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[physical bin rfid tag]]></commentInRDBMS>
+<generatorID>E106C7AD-0CE7-DD01-2AFD-F2916327FE22</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>24</dataTypeSize>
+<ownDataTypeParameters>24,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="property_id" id="A5528B5B-316B-D693-D4CC-78A41A7E1367">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[property id(surrogate key )]]></commentInRDBMS>
+<generatorID>00B864E8-286C-7A1A-A7BC-0EEB3E016EC9</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="06D8B328-91A5-5D61-A14F-48B4AAC21202" referredColumn="709E0E78-671D-9E4F-BB92-8757630EDE20"/>
+</associations>
+</Column>
+<Column name="contract_no" id="DF5923FB-6DF7-726A-85FE-BB18349A555D">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[contract number]]></commentInRDBMS>
+<generatorID>476CBAE3-132F-2345-355E-C0B0D3E4C2C6</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="CCC56BB3-7CA7-E092-F7F1-EBB32C6A9E09" referredColumn="48624277-1406-F569-6738-B3184BDE35E8"/>
+</associations>
+</Column>
+<Column name="waste_type_id" id="2136BCEE-745E-C973-526D-6FF213712617">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[waste type id]]></commentInRDBMS>
+<generatorID>3D9DF6FC-DF68-E876-8909-79DD29099049</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="CCC56BB3-7CA7-E092-F7F1-EBB32C6A9E09" referredColumn="CCC2AED1-0810-DE7E-D322-084755646D4D"/>
+</associations>
+</Column>
+<Column name="supp_date" id="B2D15AA0-EADB-FAF4-6C9B-74B9944A8E7B">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[bin supply date]]></commentInRDBMS>
+<generatorID>C24CFEA5-E4AD-5652-7B17-B2D002F1B130</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="replacement_reason" id="D296F63E-5AA9-8156-1D64-E9A734071799">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[bin replacement reason]]></commentInRDBMS>
+<generatorID>3E98A390-B3D6-FD56-F454-8B75F50D9342</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<listOfValues>
+<valueDef value="Bin Failure" description="Bin Failure"/>
+<valueDef value="Damaged by owner" description="bin damaged by owner"/>
+<valueDef value="Damaged during pickup of waste" description="bin damaged during pickup of waste"/>
+<valueDef value="Stolen" description="bin stolen"/>
+</listOfValues>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="1AE71780-8B02-438A-F986-3505C5D64382" name="PHYSICAL_BIN_PK">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>DB2AE118-BEE4-E96D-FE6E-795B5030F0FA</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0BF3228D-38AE-9F53-3544-3C8A1AA85AC7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1775B6F1-6E20-2AAE-F962-9CCC1CA46F72" name="ctr_bin_ty_phy_bin_fk">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>BDFDAE0E-8D59-D6A3-6150-610A023883A9</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DF5923FB-6DF7-726A-85FE-BB18349A555D"/>
+<colUsage columnID="2136BCEE-745E-C973-526D-6FF213712617"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="122CD0FC-56CC-6212-2327-4B74B430E552" name="property_phy_bin_fk">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>157E704D-08C6-D18F-3FA1-457844C77EE9</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A5528B5B-316B-D693-D4CC-78A41A7E1367"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

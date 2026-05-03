@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="08086D41-9496-01A0-7F24-435DAE1304A7" containerWithKeyObject="429C510E-A761-9C8A-4AC2-C1D604E0A327" localFKIndex="815DE226-4442-E890-D54D-DEEF2E7397B4" name="ws_ty_ctr_ws_ty_fk">
+<createdBy>Linaya</createdBy>
+<createdTime>2026-05-03 13:37:50 UTC</createdTime>
+<generatorID>38975402-63F1-839C-1A08-440DD5232BBE</generatorID>
+<ownerDesignName>ca_logical</ownerDesignName>
+<referredTableLongName>WASTE_TYPE</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>B58B213C-0C82-1035-619A-E1A694A16402</referredTableID>
+<keyObject>926FEB92-DEFE-1635-9F44-A71C1150D67F</keyObject>
+<referredKeyID>926FEB92-DEFE-1635-9F44-A71C1150D67F</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>waste_type_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>
