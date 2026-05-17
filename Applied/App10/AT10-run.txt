@@ -1,0 +1,6 @@
+
+  DRONE_ID DT_MODEL                                           PURCHARSEDATE                                TIMESERVICED
+---------- -------------------------------------------------- -------------------------------------------- ------------
+       101 DJI Mavic Air 2 Flymore Combo                     13 January 2021                                        3
+       118 SwellPro Spry                                     1 April 2021                                           4
+
