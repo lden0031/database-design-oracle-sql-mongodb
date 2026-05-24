@@ -1,0 +1,24 @@
+
+   CUST_ID CUSTOMER_NAME                                        COURSES_COMPLETED RENTALS_COMPLETED PERCENT_ALL_RENTALS
+---------- ---------------------------------------------------- ----------------- ----------------- -------------------
+         1 MANOLO, Waren                                                       1                 2                9.1%
+         2 LENNARD, Dudgeon                                                    1                 1                4.5%
+         3 CHRISTIANA, Brightey                                                1                 1                4.5%
+         4 RAYCHEL, Roussel                                                    1                 1                4.5%
+         5 JAMILL, Flannery                                                    2                 2                9.1%
+         6 SERENE, Pabst                                                       2                 2                9.1%
+         7 GANNON, Brenneke                                                    1                 1                4.5%
+         8 ROBBYN, Lintall                                                     1                 2                9.1%
+         9 TOWNSEND, Dunlap                                                    4                 4               18.2%
+        10 BUDDY, Juden                                                        1                 1                4.5%
+        11 NORRIE, Severy                                                      1                 1                4.5%
+        12 BEVERIE, Huntriss                                                   1                 1                4.5%
+        13 TREV, Gravie                                                        1                 0                0.0%
+        14 GWYNNE, Reder                                                       1                 1                4.5%
+        15 FARLY, Harcombe                                                     1                 1                4.5%
+        16 ALINE, Harewood                                                     1                 1                4.5%
+        17 MURIEL, Zambonini                                                   1                 1                4.5%
+        18 EMORY, Sisley                                                       1                 2                9.1%
+
+18 rows selected. 
+
