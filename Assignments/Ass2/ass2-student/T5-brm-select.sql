@@ -84,3 +84,73 @@ ON e.emp_no_manager = em.emp_no
 -- PLEASE PLACE REQUIRED SQL SELECT STATEMENT FOR THIS PART HERE
 -- ENSURE that your query is formatted and has a semicolon
 -- (;) at the end of this answer
+SELECT c.truck_vin,
+       rpad(
+           truck_rego,
+           10,
+           ' '
+       ) AS truck_rego,
+       rpad(
+           c.trailer_code,
+           12,
+           ' '
+       ) AS trailer_code,
+       lpad(
+           to_char(
+               trailer_purchase_cost,
+               '$99,999,990.99'
+           ),
+           21,
+           ' '
+       ) AS trailer_purchase_cost,
+       COUNT(job_no) AS num_jobs,
+       CASE COUNT(job_no)
+           WHEN 0 THEN
+               lpad(
+                   'No jobs',
+                   17,
+                   ' '
+               )
+           ELSE
+               lpad(
+                   to_char(
+                       sum(quote_cost),
+                       '$99,999,990.99'
+                   ),
+                   17,
+                   ' '
+               )
+       END AS total_quoted_cost,
+       CASE
+           WHEN COUNT(job_no) = 0 THEN
+               'Never Used'
+           WHEN COUNT(job_no) > (
+               SELECT AVG(COUNT(job_no))
+                 FROM combination c
+                 JOIN job j
+               ON j.truck_vin = c.truck_vin
+                  AND j.trailer_code = c.trailer_code
+                GROUP BY c.truck_vin,
+                         c.trailer_code
+           )                 THEN
+               'High Use'
+           ELSE
+               'Standard Use'
+       END AS usage
+  FROM combination c
+  JOIN truck t
+ON c.truck_vin = t.truck_vin
+  JOIN trailer tl
+ON c.trailer_code = tl.trailer_code
+  LEFT OUTER JOIN job j
+ON j.truck_vin = c.truck_vin
+   AND j.trailer_code = c.trailer_code
+  LEFT OUTER JOIN quote q
+ON q.quote_no = j.quote_no
+ GROUP BY c.truck_vin,
+          t.truck_rego,
+          c.trailer_code,
+          tl.trailer_purchase_cost
+ ORDER BY num_jobs DESC,
+          c.truck_vin,
+          trailer_code;
