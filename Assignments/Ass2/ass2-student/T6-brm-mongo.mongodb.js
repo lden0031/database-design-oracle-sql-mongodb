@@ -436,6 +436,10 @@ db.customer.find();
 // PLEASE PLACE REQUIRED MONGODB COMMAND/S FOR THIS PART HERE
 // ENSURE that your query is formatted and has a semicolon
 // (;) at the end of this answer
+// Filters enterprise targets using specific regional criteria:
+// 1. Applies a case-sensitive regular expression (/.*Melbourne.*/) to target values inside customer_address.
+// 2. Uses dot notation path evaluation to restrict profiles to recurring interactions (number_of_quotes >= 2).
+// Projection maps explicit boolean flag fields (1) to selectively display data attributes while hiding metadata.
 db.customer.find(
     {
         "customer_address": /.*Melbourne.*/,
@@ -455,6 +459,8 @@ db.customer.find(
 // (;) at the end of this answer
 
 // (i)  Add the new customer
+// Initializes a baseline empty profile trace for corporate target 'Patrick Bosse'.
+// Instantiates 'quotes' as a clean, empty array literal ready to receive structural updates.
 db.customer.insertOne({
     "_id": 1001,
     "customer_name": "Patrick Bosse",
@@ -476,6 +482,9 @@ db.customer.find(
 );
 
 // (ii) Add new quote
+// 1. $inc simultaneously scales summary metrics up by 1 (+1 quote, +1 job).
+// 2. $set re-evaluates financial stats with an updated formatted string.
+// 3. $push injects a new sub-document map into the historical nested quotes array.
 db.customer.updateOne(
     { "_id": 1001 },
     {
