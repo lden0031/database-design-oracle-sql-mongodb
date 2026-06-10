@@ -132,3 +132,16 @@ UPDATE job
 COMMIT;
 
 --3(e)
+DELETE FROM job 
+WHERE quote_no = (
+    SELECT quote_no FROM quote
+    WHERE quote_prepared_date = to_date('17 May 2026', 'dd Mon yyyy')
+    AND cust_no = (
+        SELECT cust_no FROM customer 
+        WHERE upper(cust_gname) = upper('VICTORIA') 
+        AND upper(cust_fname) = upper('ELLA') 
+        AND upper(cust_bname) = upper('Flintstone Store')
+    )
+);
+
+COMMIT;
