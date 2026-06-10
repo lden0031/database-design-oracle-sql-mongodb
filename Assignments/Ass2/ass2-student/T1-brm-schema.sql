@@ -167,3 +167,34 @@ ALTER TABLE quote ADD CONSTRAINT quote_pk PRIMARY KEY ( quote_no );
 
 
 -- Add all missing FK Constraints below here
+-- Foreign Keys for EMPLOYEE Table
+ALTER TABLE employee
+    ADD CONSTRAINT employee_employee_fk FOREIGN KEY ( emp_no_manager )
+        REFERENCES employee ( emp_no );
+
+-- Foreign Keys for JOB Table
+ALTER TABLE job
+    ADD CONSTRAINT quote_job_fk FOREIGN KEY ( quote_no )
+        REFERENCES quote ( quote_no );
+
+ALTER TABLE job
+    ADD CONSTRAINT sched_employee_job_fk FOREIGN KEY ( sched_emp_no )
+        REFERENCES employee ( emp_no );
+
+ALTER TABLE job
+    ADD CONSTRAINT driver_employee_job_fk FOREIGN KEY ( driver_emp_no )
+        REFERENCES employee ( emp_no );
+
+-- Composite Foreign Key linking to the COMBINATION table
+ALTER TABLE job
+    ADD CONSTRAINT combination_job_fk FOREIGN KEY ( trailer_code, truck_vin )
+        REFERENCES combination ( trailer_code, truck_vin );
+
+-- Foreign Keys for QUOTE Table
+ALTER TABLE quote
+    ADD CONSTRAINT customer_quote_fk FOREIGN KEY ( cust_no )
+        REFERENCES customer ( cust_no );
+
+ALTER TABLE quote
+    ADD CONSTRAINT employee_quote_fk FOREIGN KEY ( emp_no )
+        REFERENCES employee ( emp_no );
