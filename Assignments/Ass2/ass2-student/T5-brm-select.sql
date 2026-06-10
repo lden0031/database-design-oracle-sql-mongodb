@@ -13,6 +13,10 @@
 -- PLEASE PLACE REQUIRED SQL SELECT STATEMENT FOR THIS PART HERE
 -- ENSURE that your query is formatted and has a semicolon
 -- (;) at the end of this answer
+-- NVL resolves naming priority: returns business name if available, otherwise combines first/family names.
+-- The HAVING clause isolates valuable recurring profiles by applying two filtering dimensions:
+-- 1. An uncorrelated subquery that evaluates the system-wide global average cost.
+-- 2. A simple count filter ensuring the customer has requested more than one quote.
 SELECT c.cust_no,
        nvl(
            cust_bname,
@@ -29,11 +33,10 @@ SELECT c.cust_no,
 ON c.cust_no = q.cust_no
  GROUP BY c.cust_no,
           nvl(
-              cust_bname,
-              cust_gname
-              || ' '
-              || cust_fname
-          )
+           cust_bname,
+           trim(cust_gname
+                || ' ' || cust_fname)
+       )
 HAVING AVG(quote_cost) > (
         SELECT AVG(quote_cost)
           FROM quote
@@ -46,6 +49,10 @@ HAVING AVG(quote_cost) > (
 -- PLEASE PLACE REQUIRED SQL SELECT STATEMENT FOR THIS PART HERE
 -- ENSURE that your query is formatted and has a semicolon
 -- (;) at the end of this answer
+-- Uses a LEFT OUTER JOIN self-joining the employee table back onto itself (e AS employee, em AS manager)
+-- to ensure high-level directors with an emp_no_manager value of NULL are retained.
+-- The inline scalar subquery counts operations from the JOB log exclusively for truck dispatchers ('T'),
+-- ensuring mechanics, drivers, and standard managers naturally resolve to a NULL output for this metric.
 SELECT e.emp_no,
        TRIM(e.emp_gname
             || ' ' || e.emp_fname) AS emp_name,
@@ -84,6 +91,12 @@ ON e.emp_no_manager = em.emp_no
 -- PLEASE PLACE REQUIRED SQL SELECT STATEMENT FOR THIS PART HERE
 -- ENSURE that your query is formatted and has a semicolon
 -- (;) at the end of this answer
+-- Preserves unused stock combinations by implementing a cascading LEFT OUTER JOIN sequence 
+-- extending from COMBINATION out through the active transaction records (JOB and QUOTE tables).
+-- Employs strict formatting padding (RPAD for text left-alignment, LPAD for numeric right-alignment)
+-- to ensure column widths perfectly conform to display boundaries without truncation.
+-- Dynamic categorization classifies pairs via an aggregate nested subquery calculation:
+-- 'Never Used' (zero bookings), 'High Use' (exceeding average cross-pair booking frequencies), or 'Standard Use'.
 SELECT c.truck_vin,
        rpad(
            truck_rego,
