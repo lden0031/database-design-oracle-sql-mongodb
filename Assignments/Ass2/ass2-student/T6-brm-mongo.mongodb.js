@@ -476,6 +476,34 @@ db.customer.find(
 );
 
 // (ii) Add new quote
+db.customer.updateOne(
+    { "_id": 1001 },
+    {
+        "$inc": {
+            "customer_stats.number_of_quotes": 1,
+            "customer_stats.number_of_jobs": 1
+        },
+        "$set": {
+            "customer_stats.total_paid_jobcost": "$3200.00"
+        },
+        "$push": {
+            "quotes": {
+                "quote_no": 2002,
+                "quote_prepared_on": "04-Jun-2026",
+                "preferred_start_date": "09-Jun-2026",
+                "start_location": "Adelaide SA",
+                "end_location": "Melbourne VIC",
+                "quote_cost": "$3200.00",
+                "assigned_to_job": "Y",
+                "job_cost": "$3200.00"
+            }
+        }
+    }
+);
 
+// Show the customer details
+db.customer.find(
+    { "_id": { "$eq": 1001 } }
+);
 
 // End of file - do not remove
