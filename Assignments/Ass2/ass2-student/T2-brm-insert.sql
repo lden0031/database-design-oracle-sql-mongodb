@@ -15,6 +15,7 @@ I used these prompts:
 --------------------------------------
 --INSERT INTO employee
 --------------------------------------
+-- insert 2 manager
 INSERT INTO employee (
     emp_no,
     emp_gname,
@@ -47,6 +48,7 @@ INSERT INTO employee (
            'B',
            NULL );
 
+-- insert 2 truck dispatcher
 INSERT INTO employee (
     emp_no,
     emp_gname,
@@ -79,6 +81,7 @@ INSERT INTO employee (
            'T',
            1 );
 
+-- insert 2 mechanic
 INSERT INTO employee (
     emp_no,
     emp_gname,
@@ -111,6 +114,7 @@ INSERT INTO employee (
            'M',
            2 );
 
+-- insert 4 driver
 INSERT INTO employee (
     emp_no,
     emp_gname,
