@@ -161,3 +161,34 @@ VALUES (10, TO_DATE('15-May-2026 06:00', 'dd-Mon-yyyy hh24:mi'), TO_DATE('16-May
 
 -- Remaining Jobs 
 
+INSERT INTO JOB (job_no, job_pickup_dt, job_intended_dropoff_dt, job_cost, job_payment_made, quote_no, sched_emp_no, driver_emp_no, trailer_code, truck_vin)
+VALUES (11, TO_DATE('21-May-2026 08:00', 'dd-Mon-yyyy hh24:mi'), TO_DATE('22-May-2026 17:00', 'dd-Mon-yyyy hh24:mi'), NULL, 'Y', 11, 11, 32, 'TRL01', '1HGBH41JXMN109186');
+
+INSERT INTO JOB (job_no, job_pickup_dt, job_intended_dropoff_dt, job_cost, job_payment_made, quote_no, sched_emp_no, driver_emp_no, trailer_code, truck_vin)
+VALUES (12, TO_DATE('28-May-2026 07:00', 'dd-Mon-yyyy hh24:mi'), TO_DATE('29-May-2026 16:00', 'dd-Mon-yyyy hh24:mi'), NULL, 'Y', 12, 10, 33, 'TRL02', '2FMDK3GC8BBA12345');
+
+INSERT INTO JOB (job_no, job_pickup_dt, job_intended_dropoff_dt, job_cost, job_payment_made, quote_no, sched_emp_no, driver_emp_no, trailer_code, truck_vin)
+VALUES (13, TO_DATE('10-Jun-2026 05:00', 'dd-Mon-yyyy hh24:mi'), TO_DATE('12-Jun-2026 19:00', 'dd-Mon-yyyy hh24:mi'), NULL, 'Y', 13, 11, 30, 'TRL08', '5XYKT3A69CG234567');
+
+INSERT INTO JOB (job_no, job_pickup_dt, job_intended_dropoff_dt, job_cost, job_payment_made, quote_no, sched_emp_no, driver_emp_no, trailer_code, truck_vin)
+VALUES (14, TO_DATE('22-Jun-2026 08:00', 'dd-Mon-yyyy hh24:mi'), TO_DATE('24-Jun-2026 15:00', 'dd-Mon-yyyy hh24:mi'), NULL, 'N', 14, 11, 31, 'TRL06', '1FTFW1ET5DFC10112');
+
+INSERT INTO JOB (job_no, job_pickup_dt, job_intended_dropoff_dt, job_cost, job_payment_made, quote_no, sched_emp_no, driver_emp_no, trailer_code, truck_vin)
+VALUES (15, TO_DATE('09-May-2026 09:00', 'dd-Mon-yyyy hh24:mi'), TO_DATE('09-May-2026 11:00', 'dd-Mon-yyyy hh24:mi'), NULL, 'Y', 15, 10, 32, 'TRL07', '2C4RDGCG8ER123789');
+
+INSERT INTO JOB (job_no, job_pickup_dt, job_intended_dropoff_dt, job_cost, job_payment_made, quote_no, sched_emp_no, driver_emp_no, trailer_code, truck_vin)
+VALUES (16, TO_DATE('13-May-2026 08:00', 'dd-Mon-yyyy hh24:mi'), TO_DATE('14-May-2026 17:00', 'dd-Mon-yyyy hh24:mi'), NULL, 'Y', 16, 11, 33, 'TRL01', '1HGBH41JXMN109186');
+
+INSERT INTO JOB (job_no, job_pickup_dt, job_intended_dropoff_dt, job_cost, job_payment_made, quote_no, sched_emp_no, driver_emp_no, trailer_code, truck_vin)
+VALUES (17, TO_DATE('19-May-2026 10:00', 'dd-Mon-yyyy hh24:mi'), TO_DATE('19-May-2026 14:00', 'dd-Mon-yyyy hh24:mi'), NULL, 'Y', 17, 10, 30, 'TRL04', '4T1BF1FK5CU123456');
+
+INSERT INTO JOB (job_no, job_pickup_dt, job_intended_dropoff_dt, job_cost, job_payment_made, quote_no, sched_emp_no, driver_emp_no, trailer_code, truck_vin)
+VALUES (18, TO_DATE('27-May-2026 07:00', 'dd-Mon-yyyy hh24:mi'), TO_DATE('28-May-2026 16:00', 'dd-Mon-yyyy hh24:mi'), NULL, 'Y', 18, 11, 31, 'TRL03', '2C4RDGCG8ER123789');
+
+INSERT INTO JOB (job_no, job_pickup_dt, job_intended_dropoff_dt, job_cost, job_payment_made, quote_no, sched_emp_no, driver_emp_no, trailer_code, truck_vin)
+VALUES (19, TO_DATE('02-Jun-2026 06:00', 'dd-Mon-yyyy hh24:mi'), TO_DATE('05-Jun-2026 18:00', 'dd-Mon-yyyy hh24:mi'), NULL, 'N', 19, 10, 32, 'TRL02', '5FNRL5H40BB098765');
+
+INSERT INTO JOB (job_no, job_pickup_dt, job_intended_dropoff_dt, job_cost, job_payment_made, quote_no, sched_emp_no, driver_emp_no, trailer_code, truck_vin)
+VALUES (20, TO_DATE('12-Jun-2026 08:00', 'dd-Mon-yyyy hh24:mi'), TO_DATE('13-Jun-2026 15:00', 'dd-Mon-yyyy hh24:mi'), NULL, 'Y', 20, 11, 33, 'TRL04', '1FTFW1ET5DFC10112');
+
+COMMIT;
